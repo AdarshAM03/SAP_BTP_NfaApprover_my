@@ -246,6 +246,9 @@
           },
           "sap.fe.templates.ObjectPage.ObjectPageController#nfaapprovers::Rules_RulesToRulesLevelsObjectPage": {
             "controllerName": "nfaapprovers.ext.controller.RulesToLevelsObjectPage"
+          },
+          "sap.fe.templates.ObjectPage.ObjectPageController#nfaapprovers::Rules_RulesToRulesLevels_RulesLevelsToRulesApproversObjectPage": {
+            "controllerName": "nfaapprovers.ext.controller.RulesLevelsToApprovers"
           }
         }
       }

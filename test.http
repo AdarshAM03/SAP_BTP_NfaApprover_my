@@ -1,0 +1,4 @@
+GET http://localhost:39333/odata/v4/nfa-form/generatePDF(DocId='Doc85512143')
+
+####
+GET http://localhost:33887/odata/v4/nfa-form/generateExcel(DocId='Doc85512143')

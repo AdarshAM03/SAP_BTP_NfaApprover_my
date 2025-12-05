@@ -73,7 +73,8 @@ entity NfaDetails @managed {
         // SubmittedDate                              : String;
         // ExistingPOARCContractValue                 : String;
 
-        BaseLanguage                           : String; //
+        BaseLanguage 
+                                  : String; //
         Commodity                              : String; //
         Regions                                : String; //
         Departments                            : String; //
@@ -374,6 +375,7 @@ entity NfaCommentsHistory : managed {
     key NfaNumber                      : String;
         User                           : String;
         Comments                       : LargeString;
+        
         Status                         : String;
         NfaCommentsHistoryToNfaDetails : Association to one NfaDetails
                                              on NfaCommentsHistoryToNfaDetails.NfaNumber = NfaNumber;

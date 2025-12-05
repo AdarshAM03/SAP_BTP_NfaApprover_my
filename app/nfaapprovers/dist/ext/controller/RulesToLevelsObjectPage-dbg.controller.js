@@ -11,7 +11,7 @@ sap.ui.define(['sap/ui/core/mvc/ControllerExtension'], function (ControllerExten
              */
 			onInit: function () {
 				debugger
-				sap.ui.getCore().byId("nfaapprovers::Rules_RulesToRulesLevelsObjectPage--fe::EditableHeaderSubSection").setVisible(false)
+				// sap.ui.getCore().byId("nfaapprovers::Rules_RulesToRulesLevelsObjectPage--fe::EditableHeaderSubSection").setVisible(false)
 				// you can access the Fiori elements extensionAPI via this.base.getExtensionAPI
 				var oModel = this.base.getExtensionAPI().getModel();
 			}

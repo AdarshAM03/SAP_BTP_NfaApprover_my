@@ -20,7 +20,7 @@ modules:
     builder: npm-ci
 - name: NFAApprovers-db-deployer
   type: hdb
-  path: db
+  path: gen/db
   requires:
   - name: NfaDb-db
   parameters:
